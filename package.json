@@ -42,7 +42,7 @@
   "devDependencies": {
     "eslint": "^10.16.0",
     "husky": "^9.1.7",
-    "neostandard": "^0.14.1"
+    "neostandard": "^0.14.2"
   },
   "dependencies": {
     "fastify": "^5.12.8",
